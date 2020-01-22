@@ -8,8 +8,8 @@
 * **String** DataFrameName - used to name a DataFrame for ID or presentation purposes.
 * **Int** numRows - the number of rows
 * **Int** numColumns - the number of columns
-* **ArrayList<Column>** - the array list of column objects
-* **ArrayList<Row>** - the array list of rows
+* **ArrayList<Column>** columns - the array list of column objects
+* **ArrayList<Row>** rows - the array list of rows
 * **ArrayList<String>** columnNames - an arraylist of all the column names
 * **ArrayList<Character>** columnTypes - an arraylist of char's that specify each columns type
 * **ArrayList<Integer>** numericIndexes - an array list specifying numeric columns, used for easily grabbing columns for functions that are only applicable for numeric data.
