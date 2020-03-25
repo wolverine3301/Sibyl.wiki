@@ -18,6 +18,10 @@ These are methods used to measure how well a regression works.
 * represents the proportion of the variance for a dependent variable that's explained by an independent variable or variables in a regression model. 
 * explains to what extent the variance of one variable explains the variance of the second variable.
 * So, if the R^2 of a model is 0.50, then approximately half of the observed variation can be explained by the model's inputs.
+### Standard Error (SE)
+* The standard error of the model, denoted by **SE** , is our estimate of the standard deviation of the noise in Y (the variation in it that is considered unexplainable)
+* Smaller is better
+* we want the model to explain as much of the variation as possible. In the mean model, the standard error of the model is just is the sample standard deviation of Y
 ### Mean Absolute Error
 *  is a common measure of forecast error in time series analysis
 * **MAE** is the average vertical distance between each point and the regression line.
