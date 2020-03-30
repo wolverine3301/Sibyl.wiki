@@ -1,9 +1,10 @@
 # Contents
 1. [Introduction](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#what-is-regression)
 2. [Types of Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#types-of-regression)
-3. Measuring how good a regression is
-4. How to pick a regression
-5. 
+3. [Simple Regressions](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#simple-regressions)
+4. [Advanced Regressions](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#advanced-types-of-regression)
+5. Measuring how good a regression is
+6. How to pick a regression
 # What is Regression?
 * regression is taking a plot of points and making a line or function to best describe the points
 * used for forecasting the future or just understanding data available.
@@ -20,21 +21,22 @@
 
 **Advanced Regression** - fitting a line to a curve with extra steps
 
-* Quantile Regression
-* Ordinal Regression
-* Ridge Regression
-* Lasso Regression
-* Elastic Net Regression
-* Principal Component Regression (PCR)
-* Partial Least Squares Regression (PLS)
-* Support Vector Regression
-* Poisson Regression
-* Quasi Poisson Regression
-* Negative Binomial Regression
-* Cox Regression
-* Tobit Regression
+* [Quantile Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#quantile-regression)
+* [Ordinal Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#ordinal-regression)
+* [Ridge Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#ridge-regression)
+* [Lasso Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#lasso-regression)
+* [Elastic Net Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#elastic-net-regression)
+* [Principal Component Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#principal-component-regression-pcr)
+* [Partial Least Squares Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#partial-least-squares-regression-pls)
+* [Support Vector Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#support-vector-regression)
+* [Poisson Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#poisson-regression)
+* [Quasi Poisson Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#quasi-poisson-regression)
+* [Negative Binomial Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#negative-binomial-regression)
+* [Cox Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#cox-regression)
+* [Tobit Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#tobit-regression)
 # Simple Regressions
 ## Linear Regression
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Linear_regression.svg/220px-Linear_regression.svg.png)
 ### Creation Method
 Given 2 columns X and Y, Y being the dependent variable (target we're trying to predict)
 1. **SP** - sum of products = E (x_i - x_mean) * (y_i - y_mean)
