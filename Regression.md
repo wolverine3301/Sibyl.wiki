@@ -63,6 +63,7 @@ Given 2 columns X and Y, Y being the dependent variable (target we're trying to 
 ## Tobit Regression
 
 # Evaluation Methods
+![](https://www.explainxkcd.com/wiki/images/2/24/curve_fitting.png)
 These are methods used to measure how well a regression works.
 ### R
 * same thing as persons correlation coefficient
