@@ -46,12 +46,17 @@ Given 2 columns X and Y, Y being the dependent variable (target we're trying to 
 5. **f(x)** - the prediction function, given a known value of x, predict a y value.
 
 ## Logarithmic Regression
+![](https://datascienceplus.com/wp-content/uploads/2016/02/NLS_1.png)
 ## Polynomial Regression
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Loess_curve.svg/440px-Loess_curve.svg.png)
 # Advanced types of regression
 ## Quantile Regression
+![](https://miro.medium.com/max/1410/1*r6rNyF8bm6TB68A_kx2IIw.png)
 ## Ordinal Regression
 ## Ridge Regression
+![](https://qph.fs.quoracdn.net/main-qimg-2a88e2acc009fa4de3edeb51e683ca02.webp)
 ## Lasso Regression
+
 ## Elastic Net Regression
 ## Principal Component Regression (PCR)
 ## Partial Least Squares Regression (PLS)
