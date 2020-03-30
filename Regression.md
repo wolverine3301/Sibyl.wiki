@@ -1,12 +1,66 @@
-# Linear Regression
-## Creation Method
+# Contents
+1. [Introduction](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#what-is-regression)
+2. [Types of Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#types-of-regression)
+3. Measuring how good a regression is
+4. How to pick a regression
+5. 
+# What is Regression?
+* regression is taking a plot of points and making a line or function to best describe the points
+* used for forecasting the future or just understanding data available.
+* can be used to reduce data. why would u want to reduce data? well if you have a set of ten thousand points that can be pretty much summed up by y = x , then that's better for both execution and memory performance.
+* can be used for tons of variables at once, though you wont really be able to visualize it beyond 3. Yeah you can use one line to predict weight based on a linear combination of height, caloric intake, exercise, tv watching, time asleep however many, with ONE single line.
+* next point you can make one line to fit a limitless amount of variables. It can be the best fitting line to describe these combos but even if it fits it the best it can doesn't mean it will be good at predicting. 
+* there are tons of regressions, straight lines, curved lines, lines with even more curves, circular lines, tons of different lines.
+* There are advantages and disadvantages of each regression depending on situation. For our purposes we will be going in detail on how and when to choose a certain type of regression to speed up processing time.
+# Types of Regression
+**Simple regressions** - these are simple(not so simple) methods to fit a line to a curve
+* [Linear Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#linear-regression)
+* [Logarithmic Regression ](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#logarithmic-regression)
+* [Polynomial Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#polynomial-regression)
+
+**Advanced Regression** - fitting a line to a curve with extra steps
+
+* Quantile Regression
+* Ordinal Regression
+* Ridge Regression
+* Lasso Regression
+* Elastic Net Regression
+* Principal Component Regression (PCR)
+* Partial Least Squares Regression (PLS)
+* Support Vector Regression
+* Poisson Regression
+* Quasi Poisson Regression
+* Negative Binomial Regression
+* Cox Regression
+* Tobit Regression
+# Simple Regressions
+## Linear Regression
+### Creation Method
 Given 2 columns X and Y, Y being the dependent variable (target we're trying to predict)
 1. **SP** - sum of products = E (x_i - x_mean) * (y_i - y_mean)
 2. **SST** - total sum of squares = E (x_i - x_mean)^2
 3. **Slope** - the slope of the line = SP / SST
 4. **intercept** - y intercept of the line = y_mean - (slope * x_mean)
 5. **f(x)** - the prediction function, given a known value of x, predict a y value.
-## Evaluation Methods
+
+## Logarithmic Regression
+## Polynomial Regression
+# Advanced types of regression
+## Quantile Regression
+## Ordinal Regression
+## Ridge Regression
+## Lasso Regression
+## Elastic Net Regression
+## Principal Component Regression (PCR)
+## Partial Least Squares Regression (PLS)
+## Support Vector Regression
+## Poisson Regression
+## Quasi Poisson Regression
+## Negative Binomial Regression
+## Cox Regression
+## Tobit Regression
+
+# Evaluation Methods
 These are methods used to measure how well a regression works.
 ### R
 * same thing as persons correlation coefficient
