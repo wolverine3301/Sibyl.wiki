@@ -49,6 +49,17 @@ Given 2 columns X and Y, Y being the dependent variable (target we're trying to 
 ![](https://datascienceplus.com/wp-content/uploads/2016/02/NLS_1.png)
 ## Polynomial Regression
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Loess_curve.svg/440px-Loess_curve.svg.png)
+
+**Polynomial regression is hard and looks like this: y = x^3 + x^2 + x + b**
+* Is a regression with multiple exponential terms with how many being given as a parameter
+* The more terms you add, the time complexity increases exponentially.
+* Usually high degree polynomials are not very useful. Even if an 8th degree polynomial fits the scatter plot perfectly,
+It will probably be overfitted to the points and not useful to predicting future values.
+* can be thought of as a multiple linear regression
+### How its done
+* Requires linear algebra and calculus
+* using matrices to solve systems of equations
+A polynomial is pretty much a multi-linear regression, for example a linear regression **y = mx+b** is a polynomial of 1 degree.
 # Advanced types of regression
 ## Quantile Regression
 ![](https://miro.medium.com/max/1410/1*r6rNyF8bm6TB68A_kx2IIw.png)
