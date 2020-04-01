@@ -61,7 +61,7 @@ It will probably be overfitted to the points and not useful to predicting future
 * using matrices to solve systems of equations
 A polynomial is pretty much a multi-linear regression, for example a linear regression **y = mx+b** is a polynomial of 1 degree.
 So to calculate a polynomial regression of degree 1 , which will be a linear regression,
-![](https://latex.codecogs.com/png.latex?\inline&space;y&space;=&space;mx&space;&plus;&space;b\textup{&space;and&space;columns&space;X&space;and&space;Y.}\\*&space;\textup{To&space;start&space;lets&space;say&space;there&space;are&space;only&space;2&space;points.}\\*\\*&space;y_{1}&space;=&space;m(x_{1})&space;&plus;&space;b\\*&space;y_{2}&space;=&space;m(x_{2})&space;&plus;&space;b\\*\\*&space;\textup{Solve&space;these&space;equations}\\*&space;y_{1}&space;-&space;m(x_{1})&space;=&space;b\\*&space;y_{2}&space;=&space;m(x_{2})&space;&plus;&space;[y_{1}&space;-&space;m(x_{1})]&space;\textup{&space;,&space;simplify&space;}\\*&space;y_{2}&space;=&space;m(x_{2}&space;-&space;x_{1})&space;&plus;&space;y_{1}&space;\textup{&space;,&space;solve&space;}\\*&space;y_{2}&space;-&space;y_{1}&space;=&space;m(x_{2}&space;-&space;x_{1})\\*\\*&space;\frac{y_{2}&space;-&space;y_{1}}{x_{2}&space;-&space;x_{1}}&space;=&space;m\\*\\*&space;\textup{With&space;m&space;known&space;you&space;can&space;now&space;solve&space;for&space;}b)
+
 
 # Advanced types of regression
 ## Quantile Regression
