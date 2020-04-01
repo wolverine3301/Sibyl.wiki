@@ -1,6 +1,6 @@
 # Contents
-1. [Introduction](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#what-is-regression)
-2. [Types of Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#types-of-regression)
+1. [Introduction](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/#what-is-regression)
+2. [Types of Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/#types-of-regression)
 3. [Simple Regressions](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#simple-regressions)
 4. [Advanced Regressions](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#advanced-types-of-regression)
 5. Measuring how good a regression is
