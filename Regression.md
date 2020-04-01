@@ -15,13 +15,13 @@
 * There are advantages and disadvantages of each regression depending on situation. For our purposes we will be going in detail on how and when to choose a certain type of regression to speed up processing time.
 # Types of Regression
 **Simple regressions** - these are simple(not so simple) methods to fit a line to a curve
-* [Linear Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#linear-regression)
-* [Logarithmic Regression ](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#logarithmic-regression)
-* [Polynomial Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#polynomial-regression)
+* [Linear Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/#linear-regression)
+* [Logarithmic Regression ](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/#logarithmic-regression)
+* [Polynomial Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/#polynomial-regression)
 
 **Advanced Regression** - fitting a line to a curve with extra steps
 
-* [Quantile Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/_edit#quantile-regression)
+* [Quantile Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression/#quantile-regression)
 * [Ordinal Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#ordinal-regression)
 * [Ridge Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#ridge-regression)
 * [Lasso Regression](https://github.com/Gilgamesh69/Sibyl/wiki/Regression#lasso-regression)
