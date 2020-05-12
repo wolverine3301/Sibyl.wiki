@@ -1,6 +1,6 @@
 # Methods of ranking and comparing different variables
 
-
+![](https://3qeqpr26caki16dnhd19sv6by6v-wpengine.netdna-ssl.com/wp-content/uploads/2019/11/How-to-Choose-Feature-Selection-Methods-For-Machine-Learning.png)
 ## Continuous Numeric
 * Pearson correlation
 * Spearman correlation
